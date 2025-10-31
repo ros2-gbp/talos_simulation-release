@@ -2,6 +2,39 @@
 Changelog for package talos_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+2.0.3 (2025-09-15)
+------------------
+* Merge branch 'increase/clock/rate' into 'humble-devel'
+  Increase the clock_rate for TALOS simulation
+  See merge request robots/talos_simulation!26
+* Increase the clock_rate for TALOS simulation
+* Contributors: Sai Kishor Kothakota
+
+2.0.2 (2025-07-31)
+------------------
+* Merge branch 'fix/missing_dep' into 'humble-devel'
+  Add missing dep to talos_bringup
+  See merge request robots/talos_simulation!25
+* Add missing dep to talos_bringup
+* Merge branch 'debug_arg' into 'humble-devel'
+  Add debug argument
+  See merge request robots/talos_simulation!24
+* Merge branch 'debug_arg' of gitlab:robots/talos_simulation into debug_arg
+* Add talos_moveit_config as exec_dependency
+* Add debug argument to talos_gazebo.launch an forward it to pal_gazebo
+* Add talos_moveit_config as exec_dependency
+* Add debug argument to talos_gazebo.launch an forward it to pal_gazebo
+* Contributors: Adrià Roig, Pierre Fernbach, Sai Kishor Kothakota, oscarmartinez
+
+2.0.1 (2025-05-22)
+------------------
+* Merge branch 'sim_time' into 'humble-devel'
+  Fix use_sim_time
+  See merge request robots/talos_simulation!21
+* Fix use_sim_time
+* add LICENSE file
+* Contributors: Adrià Roig, Sai Kishor Kothakota
+
 2.0.0 (2024-09-18)
 ------------------
 * Merge branch 'ros2-migration' into 'humble-devel'
